@@ -1,0 +1,11 @@
+C:\Users\SRCB-IT-ADMIN\source\repos\sadaswd\sadaswd\bin\Debug\sadaswd.exe.config
+C:\Users\SRCB-IT-ADMIN\source\repos\sadaswd\sadaswd\bin\Debug\sadaswd.exe
+C:\Users\SRCB-IT-ADMIN\source\repos\sadaswd\sadaswd\bin\Debug\sadaswd.pdb
+C:\Users\SRCB-IT-ADMIN\source\repos\sadaswd\sadaswd\obj\Debug\sadaswd.csproj.AssemblyReference.cache
+C:\Users\SRCB-IT-ADMIN\source\repos\sadaswd\sadaswd\obj\Debug\sadaswd.Form1.resources
+C:\Users\SRCB-IT-ADMIN\source\repos\sadaswd\sadaswd\obj\Debug\sadaswd.Properties.Resources.resources
+C:\Users\SRCB-IT-ADMIN\source\repos\sadaswd\sadaswd\obj\Debug\sadaswd.csproj.GenerateResource.cache
+C:\Users\SRCB-IT-ADMIN\source\repos\sadaswd\sadaswd\obj\Debug\sadaswd.csproj.CoreCompileInputs.cache
+C:\Users\SRCB-IT-ADMIN\source\repos\sadaswd\sadaswd\obj\Debug\sadaswd.exe
+C:\Users\SRCB-IT-ADMIN\source\repos\sadaswd\sadaswd\obj\Debug\sadaswd.pdb
+C:\Users\SRCB-IT-ADMIN\source\repos\sadaswd\sadaswd\obj\Debug\sadaswd.Form2.resources
